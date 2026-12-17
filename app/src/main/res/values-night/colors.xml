@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 70% Neutros (Modo oscuro para bodega / turno nocturno) -->
+    <color name="canvas">#0F172A</color>
+    <color name="paper">#1E293B</color>
+    <color name="surface_subtle">#172033</color>
+    <color name="ink">#F8FAFC</color>
+    <color name="ink_soft">#CBD5E1</color>
+    <color name="muted">#94A3B8</color>
+    <color name="rule">#334155</color>
+    <color name="disabled_surface">#263348</color>
+    <color name="disabled_text">#64748B</color>
+    <color name="on_brand">#FFFFFF</color>
+
+    <!-- 20% Primario -->
+    <color name="primary">#2B679E</color>
+    <color name="primary_dark">#1F4E79</color>
+    <color name="primary_soft">#172B42</color>
+
+    <!-- 10% Acento + Semánticos más luminosos para contraste nocturno -->
+    <color name="accent">#FF8A3D</color>
+    <color name="accent_dark">#EA7324</color>
+    <color name="status_ok">#22C55E</color>
+    <color name="status_low">#FBBF24</color>
+    <color name="status_empty">#F87171</color>
+    <color name="status_info">#38BDF8</color>
+
+    <!-- Superficie del Widget y Hero -->
+    <color name="widget_bg_start">#1B446A</color>
+    <color name="widget_bg_end">#122E4A</color>
+    <color name="widget_border">#2E6394</color>
+    <color name="widget_surface">#173A5C</color>
+    <color name="widget_surface_pressed">#255582</color>
+    <color name="widget_text">#F8FAFC</color>
+    <color name="widget_muted">#CBD5E1</color>
+    <color name="widget_track">#0E243B</color>
+    <color name="widget_ok">#22C55E</color>
+    <color name="widget_low">#FBBF24</color>
+    <color name="widget_empty">#F87171</color>
+    <color name="widget_info">#38BDF8</color>
+</resources>

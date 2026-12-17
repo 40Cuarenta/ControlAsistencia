@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 70% Neutros (Modo claro) -->
+    <color name="canvas">#F8FAFC</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="surface_subtle">#F1F5F9</color>
+    <color name="ink">#0F172A</color>
+    <color name="ink_soft">#334155</color>
+    <color name="muted">#64748B</color>
+    <color name="rule">#E2E8F0</color>
+    <color name="disabled_surface">#E2E8F0</color>
+    <color name="disabled_text">#94A3B8</color>
+    <color name="on_brand">#FFFFFF</color>
+
+    <!-- 20% Primario (Azul petróleo sobrio) -->
+    <color name="primary">#1F4E79</color>
+    <color name="primary_dark">#163A5C</color>
+    <color name="primary_soft">#EFF6FF</color>
+
+    <!-- 10% Acento + Semánticos de estado -->
+    <color name="accent">#FF8A3D</color>
+    <color name="accent_dark">#EA7324</color>
+    <color name="status_ok">#16A34A</color>
+    <color name="status_low">#F59E0B</color>
+    <color name="status_empty">#DC2626</color>
+    <color name="status_info">#0EA5E9</color>
+
+    <!-- Superficie del Widget y Hero (Azul petróleo profundo) -->
+    <color name="widget_bg_start">#1F4E79</color>
+    <color name="widget_bg_end">#153655</color>
+    <color name="widget_border">#2E6394</color>
+    <color name="widget_surface">#1A4166</color>
+    <color name="widget_surface_pressed">#275987</color>
+    <color name="widget_text">#F8FAFC</color>
+    <color name="widget_muted">#CBD5E1</color>
+    <color name="widget_track">#122E4A</color>
+    <color name="widget_ok">#22C55E</color>
+    <color name="widget_low">#FBBF24</color>
+    <color name="widget_empty">#F87171</color>
+    <color name="widget_info">#38BDF8</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alacena</string>
+    <string name="product_title">Café de altura</string>
+    <string name="widget_preview_count">24</string>
+    <string name="widget_preview_meta">Bebidas · 1/4</string>
+    <string name="widget_preview_status">✓ Suficiente · Mín. 10</string>
+    <string name="widget_units_short">u.</string>
+    <string name="add_unit">Sumar 1</string>
+    <string name="add_five_units">Sumar 5</string>
+    <string name="remove_unit">Restar 1</string>
+    <string name="prev_product">Anterior</string>
+    <string name="next_product">Siguiente</string>
+    <string name="add_symbol">+1</string>
+    <string name="add_five_symbol">+5</string>
+    <string name="remove_symbol">−1</string>
+    <string name="pin_widget">Fijar widget</string>
+    <string name="widget_description">Control rápido de existencias y estado de stock en Alacena.</string>
+    <string name="widget_manual">Mantén pulsado el escritorio de Android, abre Widgets y arrastra Alacena.</string>
+    <string name="open_app">Abrir en Alacena</string>
+</resources>
